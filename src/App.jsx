@@ -1,5 +1,7 @@
 import { useState, useEffect } from "react";
 import Navbar from "./components/Navbar";
+import spiderLogo from "./assets/spiderlogo.jpg";
+import venomLogo from "./assets/venomlogo.jpg";
 
 function App() {
   const [theme, setTheme] = useState(() => {
@@ -16,14 +18,26 @@ function App() {
     } catch {}
   }, [theme]);
 
+  const isDark = theme === "dark";
+
   return (
-    <div className={`${theme} min-h-screen bg-bg text-text`}>
-      <Navbar
-        theme={theme}
-        onToggleTheme={() =>
-          setTheme((current) => (current === "light" ? "dark" : "light"))
-        }
+    <div className={`${theme} relative min-h-screen bg-bg text-text`}>
+      <div
+        aria-hidden="true"
+        className={`pointer-events-none fixed inset-0 z-0 bg-contain bg-center bg-no-repeat opacity-20 ${
+          isDark ? "mix-blend-screen" : "mix-blend-multiply"
+        }`}
+        style={{ backgroundImage: `url(${isDark ? venomLogo : spiderLogo})` }}
       />
+
+      <div className="relative z-10">
+        <Navbar
+          theme={theme}
+          onToggleTheme={() =>
+            setTheme((current) => (current === "light" ? "dark" : "light"))
+          }
+        />
+      </div>
     </div>
   );
 }
