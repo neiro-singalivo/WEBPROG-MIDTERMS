@@ -30,7 +30,7 @@ function App() {
         style={{ backgroundImage: `url(${isDark ? venomLogo : spiderLogo})` }}
       />
 
-      <div className="relative z-10">
+      <div className="relative z-10 pt-3">
         <Navbar
           theme={theme}
           onToggleTheme={() =>

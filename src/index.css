@@ -6,6 +6,9 @@
   --color-text: var(--text);
   --color-muted: var(--muted);
   --color-line: var(--line);
+  --color-nav: var(--nav-bg);
+  --color-nav-fg: var(--nav-fg);
+  --color-nav-accent: var(--nav-accent);
 }
 
 :root {
@@ -32,6 +35,9 @@ body {
   --text: #1f2937;
   --muted: #64748b;
   --line: #dbe1e8;
+  --nav-bg: #c8102e;
+  --nav-fg: #ffffff;
+  --nav-accent: #ffffff;
 }
 
 .dark {
@@ -40,6 +46,9 @@ body {
   --text: #f8fafc;
   --muted: #a3b0c2;
   --line: #374151;
+  --nav-bg: rgb(31 41 55 / 0.7);
+  --nav-fg: #f8fafc;
+  --nav-accent: #ff4d7a;
 }
 
 .redaction {
