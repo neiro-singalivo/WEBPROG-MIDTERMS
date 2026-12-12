@@ -26,7 +26,7 @@ export default function Navbar({ theme, onToggleTheme }) {
           >
             <Spiderlogos theme={theme} className="h-7 w-auto" />
           </span>
-          <span>Neiro</span>
+          <span className="goodtimes ml-5">Neiro</span>
         </a>
 
         <div className="flex items-center gap-2">
