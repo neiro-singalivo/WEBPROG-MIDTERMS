@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-bg: var(--page-bg);
+  --color-surface: var(--surface);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+}
+
+:root {
+  font-family: system-ui, sans-serif;
+  color: #1f2937;
+  background: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.light {
+  --page-bg: #ffffff;
+  --surface: #f8fafc;
+  --text: #1f2937;
+  --muted: #64748b;
+  --line: #dbe1e8;
+}
+
+.dark {
+  --page-bg: #111827;
+  --surface: #1f2937;
+  --text: #f8fafc;
+  --muted: #a3b0c2;
+  --line: #374151;
+}
+
+.redaction {
+  font-family: "Redaction", serif;
+}
+
+.redaction-regular {
+  font-family: "Redaction", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.redaction-bold {
+  font-family: "Redaction", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.redaction-italic {
+  font-family: "Redaction", serif;
+  font-weight: 400;
+  font-style: italic;
+}
