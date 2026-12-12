@@ -1,5 +1,15 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Good Times";
+  src: url("./fonts/Good Times Rg.otf") format("opentype");
+  font-display: swap;
+}
+
+.goodtimes {
+  font-family: "Good Times", sans-serif;
+}
+
 @theme inline {
   --color-bg: var(--page-bg);
   --color-surface: var(--surface);

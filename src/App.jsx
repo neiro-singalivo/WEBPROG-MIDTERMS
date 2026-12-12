@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import Navbar from "./components/Navbar";
 import spiderLogo from "./assets/spiderlogo.jpg";
 import venomLogo from "./assets/venomlogo.jpg";
+import Hero from "./components/Hero";
 
 function App() {
   const [theme, setTheme] = useState(() => {
@@ -37,6 +38,7 @@ function App() {
             setTheme((current) => (current === "light" ? "dark" : "light"))
           }
         />
+        <Hero theme={theme} />
       </div>
     </div>
   );
