@@ -6,7 +6,7 @@ import Hero from "./components/Hero";
 import Projects from "./components/projects";
 import Skills from "./components/skills";
 import Contact from "./components/contact";
-import { categories, projects, skills, socials } from "./data";
+import { categories, projects, skillGroups, socials } from "./data";
 
 function App() {
   const [theme, setTheme] = useState(() => {
@@ -45,7 +45,7 @@ function App() {
         <Hero theme={theme} />
       </div>
 
-      <Skills skills={skills} />
+      <Skills skillGroups={skillGroups} />
       <Projects projects={projects} categories={categories} theme={theme} />
 
       <Contact socials={socials} />

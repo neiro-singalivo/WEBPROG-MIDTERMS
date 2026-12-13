@@ -2,9 +2,10 @@ import { useState } from "react";
 import Spiderlogos from "./Spiderlogos";
 
 const links = [
-  { id: 1, label: "Skills", href: "#skills" },
-  { id: 2, label: "Projects", href: "#projects" },
-  { id: 3, label: "Contact", href: "#contact" },
+  { id: 1, label: "About", href: "#home" },
+  { id: 2, label: "Skills", href: "#skills" },
+  { id: 3, label: "Projects", href: "#projects" },
+  { id: 4, label: "Contact", href: "#contact" },
 ];
 
 export default function Navbar({ theme, onToggleTheme }) {

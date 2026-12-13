@@ -13,13 +13,11 @@ export default function Hero({ theme }) {
     <section id="home" className="py-20">
       <div className="mx-auto grid w-[min(1080px,100%-2rem)] items-center gap-10 md:grid-cols-[1.4fr_1fr]">
         <div>
-          <p className="mb-3 text-lg  text-[#2b50e6] font-semibold text-[20px]">
-            BSIT student
-          </p>
+          <h2 className="mb-6 font-display text-3xl font-extrabold">Profile</h2>
           <img
             src={Profilephoto}
             alt="Profile pic"
-            className="mb-5 h-32 w-32 rounded-full border-4 border-accent object-cover object-top shadow-lg sm:h-50 sm:w-50"
+            className="mb-5 h-32 w-32 rounded-full border-4 border-accent object-cover object-top shadow-lg sm:h-50 sm:w-50 mt-10"
           />
           <h1 className="font-display text-5xl font-extrabold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
             About Me

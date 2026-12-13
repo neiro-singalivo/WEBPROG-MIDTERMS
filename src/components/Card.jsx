@@ -3,7 +3,7 @@ function Card({ title, children, centered = false }) {
     <div className="overflow-hidden rounded-[20px] border border-line bg-surface/80 text-[13px] text-text backdrop-blur-md">
       {title && (
         <div
-          className={`bg-accent px-4 py-2 text-base font-bold text-on-accent ${
+          className={`bg-nav px-4 py-2 text-base font-bold text-nav-fg ${
             centered ? "text-center" : ""
           }`}
         >

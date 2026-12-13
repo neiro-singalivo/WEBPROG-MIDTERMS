@@ -1,16 +1,41 @@
-//  Skills Section
-export const skills = [
-  "HTML",
-  "CSS",
-  "JavaScript",
-  "React",
-  "SQL",
-  "Git",
-  "AWS basics",
-  "OutSystems",
-  "Flutter",
-  "Python",
-  "Java",
+// Skills grouped by category
+export const skillGroups = [
+  {
+    id: 1,
+    title: "Web",
+    items: [
+      { name: "HTML", icon: "fa-brands fa-html5" },
+      { name: "CSS", icon: "fa-brands fa-css3-alt" },
+      { name: "JavaScript", icon: "fa-brands fa-js" },
+      { name: "React", icon: "fa-brands fa-react" },
+    ],
+  },
+  {
+    id: 2,
+    title: "Mobile & RPA",
+    items: [
+      { name: "Flutter", icon: "fa-solid fa-mobile-screen" },
+      { name: "OutSystems", icon: "fa-solid fa-cubes" },
+    ],
+  },
+  {
+    id: 3,
+    title: "Data & Cloud",
+    items: [
+      { name: "SQL", icon: "fa-solid fa-database" },
+      { name: "AWS basics", icon: "fa-brands fa-aws" },
+      { name: "Azure", icon: "fa-solid fa-cloud" },
+    ],
+  },
+  {
+    id: 4,
+    title: "Languages & Tools",
+    items: [
+      { name: "Python", icon: "fa-brands fa-python" },
+      { name: "Java", icon: "fa-brands fa-java" },
+      { name: "Git", icon: "fa-brands fa-git-alt" },
+    ],
+  },
 ];
 
 // Project repositories and live links to github pages
