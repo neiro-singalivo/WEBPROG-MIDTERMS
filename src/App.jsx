@@ -4,8 +4,9 @@ import spiderLogo from "./assets/spiderlogo.jpg";
 import venomLogo from "./assets/venomlogo.jpg";
 import Hero from "./components/Hero";
 import Projects from "./components/projects";
-import { categories, projects, skills } from "./data";
 import Skills from "./components/skills";
+import Contact from "./components/contact";
+import { categories, projects, skills, socials } from "./data";
 
 function App() {
   const [theme, setTheme] = useState(() => {
@@ -46,6 +47,8 @@ function App() {
 
       <Skills skills={skills} />
       <Projects projects={projects} categories={categories} theme={theme} />
+
+      <Contact socials={socials} />
     </div>
   );
 }

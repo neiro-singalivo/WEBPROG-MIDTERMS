@@ -22,7 +22,7 @@ export default function Hero({ theme }) {
             className="mb-5 h-32 w-32 rounded-full border-4 border-accent object-cover object-top shadow-lg sm:h-50 sm:w-50"
           />
           <h1 className="font-display text-5xl font-extrabold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
-            Neiro Jacob Singalivo
+            About Me
           </h1>
           <div className="my-5 max-w-[46ch]">
             <Card>
