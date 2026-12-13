@@ -14,15 +14,14 @@ export const skills = [
 ];
 
 // Project repositories and live links to github pages
-export const categories = ["All", "Web", "App"];
+export const categories = ["All", "Web Development", "Outsystems"];
 
 export const projects = [
   {
     id: 1,
     title: "CSS Grid & Mobile Blog",
-    category: "Web",
-    description:
-      "Themed multi-page blog site built with CSS Grid and a mobile-first responsive layout.",
+    category: "Web Development",
+    description: "A Cyberpunk themed Blog website with a mobile view",
     tags: ["HTML", "CSS", "CSS Grid"],
     live: "https://neiro-singalivo.github.io/WEBPROG-Act3/",
     repo: "https://github.com/neiro-singalivo/WEBPROG-Act3",
@@ -30,9 +29,9 @@ export const projects = [
   {
     id: 2,
     title: "USERDES Bootstrap Site",
-    category: "Web",
+    category: "Web Development",
     description:
-      "Webpage built from my USERDES wireframe using Bootstrap components.",
+      "Webpage built from my USERDES wireframe using Bootstrap components",
     tags: ["HTML", "CSS", "Bootstrap"],
     live: "https://neiro-singalivo.github.io/WEBRPOG-Act4/",
     repo: "https://github.com/neiro-singalivo/WEBRPOG-Act4",
@@ -40,9 +39,9 @@ export const projects = [
   {
     id: 3,
     title: "JavaScript Activity",
-    category: "Web",
+    category: "Web Development",
     description:
-      "Interactive page built with vanilla JavaScript and DOM manipulation.",
+      "A Simple Expense Tracker that uses Javascript, DOM manipulation, event listeners and functions.",
     tags: ["HTML", "CSS", "JavaScript"],
     live: "https://neiro-singalivo.github.io/Activity-5-JS/",
     repo: "https://github.com/neiro-singalivo/Activity-5-JS",
@@ -50,20 +49,22 @@ export const projects = [
   {
     id: 4,
     title: "USERDES in React",
-    category: "Web",
+    category: "Web Development",
     description:
       "The USERDES project rebuilt with reusable components, props, .map() and useState.",
     tags: ["React", "Vite", "Tailwind"],
-    // live: "", Havent deployed this one yet
+    live: "https://neiro-singalivo.github.io/WEBPROG-ReactJS/",
     repo: "https://github.com/neiro-singalivo/WEBPROG-ReactJS",
   },
   {
     id: 5,
     title: "OnMyWay Shuttle App",
-    category: "App",
+    category: "Outsystems",
     description:
       "Shuttle app with guest sign-in, an admin dashboard and role-based login.",
-    tags: ["OutSystems"],
+    mentions:
+      "Collaborators for the project: Ewald Wohj Jr Manay, Jasper Makinano, Wenard Espinosa and Vince Andrew Lacuesta",
+    tags: ["OutSystems", "Group Project"],
     live: "https://edulab05.outsystemsenterprise.com/OnMyWay/Login",
     repo: "",
   },

@@ -3,7 +3,8 @@ import Navbar from "./components/Navbar";
 import spiderLogo from "./assets/spiderlogo.jpg";
 import venomLogo from "./assets/venomlogo.jpg";
 import Hero from "./components/Hero";
-import { skills } from "./data";
+import Projects from "./components/projects";
+import { categories, projects, skills } from "./data";
 import Skills from "./components/skills";
 
 function App() {
@@ -44,6 +45,10 @@ function App() {
       </div>
 
       <Skills skills={skills} />
+      <Projects
+        projects={projects}
+        categories={categories}
+      />
     </div>
   );
 }
