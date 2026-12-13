@@ -18,7 +18,7 @@ export default function Navbar({ theme, onToggleTheme }) {
       <div className="flex h-16 items-center justify-between px-4">
         <a
           href="#home"
-          className="redaction-bold flex items-center gap-2 text-3xl whitespace-nowrap"
+          className="flex items-center gap-2 text-3xl whitespace-nowrap"
         >
           <span
             className={`grid h-10 w-10 place-items-center rounded-full ${
