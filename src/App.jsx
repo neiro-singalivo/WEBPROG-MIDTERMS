@@ -7,6 +7,7 @@ import Projects from "./components/projects";
 import Skills from "./components/skills";
 import Contact from "./components/contact";
 import { categories, projects, skillGroups, socials } from "./data";
+import Footer from "./components/Footer";
 
 function App() {
   const [theme, setTheme] = useState(() => {
@@ -49,6 +50,7 @@ function App() {
       <Projects projects={projects} categories={categories} theme={theme} />
 
       <Contact socials={socials} />
+      <Footer />
     </div>
   );
 }

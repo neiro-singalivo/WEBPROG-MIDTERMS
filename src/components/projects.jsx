@@ -15,7 +15,7 @@ export default function Projects({ projects, categories, theme }) {
   return (
     <section id="projects" className="relative z-10 py-20">
       <div className="mx-auto w-[min(1080px,100%-2rem)]">
-        <h2 className="mb-6 font-display text-3xl font-extrabold">Projects</h2>
+        <h2 className="mb-6 text-3xl font-extrabold">Projects</h2>
 
         <div className="mb-6 flex flex-wrap gap-2">
           {categories.map((category) => (
@@ -42,7 +42,7 @@ export default function Projects({ projects, categories, theme }) {
                 key={project.id}
                 className="flex flex-col gap-3 rounded-2xl border border-line bg-surface p-5"
               >
-                <h3 className="font-display text-xl font-extrabold">
+                <h3 className="text-xl font-extrabold">
                   {project.title}
                 </h3>
                 <p className="flex-1 text-[0.96rem] text-muted">

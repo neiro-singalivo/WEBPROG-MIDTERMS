@@ -4,7 +4,7 @@ export default function Skills({ skillGroups }) {
   return (
     <section id="skills" className="relative z-10 py-20">
       <div className="mx-auto w-[min(1080px,100%-2rem)]">
-        <h2 className="mb-6 font-display text-3xl font-extrabold">Skills</h2>
+        <h2 className="mb-6 text-3xl font-extrabold">Skills</h2>
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {skillGroups.map((group) => (
             <Card key={group.id} title={group.title}>
