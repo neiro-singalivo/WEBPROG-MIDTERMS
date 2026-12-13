@@ -1,4 +1,5 @@
 import Card from "./Card";
+import Profilephoto from "../assets/Profilephoto.png";
 
 export default function Hero({ theme }) {
   const facts = [
@@ -15,6 +16,11 @@ export default function Hero({ theme }) {
           <p className="mb-3 text-lg  text-[#2b50e6] font-semibold text-[20px]">
             BSIT student
           </p>
+          <img
+            src={Profilephoto}
+            alt="Profile pic"
+            className="mb-5 h-32 w-32 rounded-full border-4 border-accent object-cover object-top shadow-lg sm:h-50 sm:w-50"
+          />
           <h1 className="font-display text-5xl font-extrabold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
             Neiro Jacob Singalivo
           </h1>
