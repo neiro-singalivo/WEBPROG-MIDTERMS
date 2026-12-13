@@ -8,7 +8,7 @@ export default function Skills({ skillGroups }) {
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {skillGroups.map((group) => (
             <Card key={group.id} title={group.title}>
-              <ul className="space-y-3 p-5">
+              <ul className="space-y-3 p-5 text-base">
                 {group.items.map((item) => (
                   <li key={item.name} className="flex items-center gap-3">
                     <i

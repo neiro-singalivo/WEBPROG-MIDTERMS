@@ -16,7 +16,7 @@ export default function Hero({ theme }) {
           <p className="mb-2 text-lg font-semibold text-[#f5425a]">
             BSIT Student
           </p>
-          <p className="mb-3 max-w-[40ch] text-xl text-[#2b50e6]">
+          <p className="mb-3 max-w-[40ch] text-xl text-text">
             Curious about how tech works behind the scenes, learning one project
             at a time.
           </p>
