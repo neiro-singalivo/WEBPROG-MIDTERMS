@@ -1,7 +1,8 @@
 import { useMemo, useState } from "react";
 
-export default function Projects({ projects, categories }) {
+export default function Projects({ projects, categories, theme }) {
   const [active, setActive] = useState("All");
+  const linkColor = theme === "dark" ? "text-nav-accent" : "text-nav";
 
   const visible = useMemo(
     () =>
@@ -68,7 +69,7 @@ export default function Projects({ projects, categories }) {
                       href={project.live}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="font-medium text-nav hover:underline"
+                      className={`font-medium hover:underline ${linkColor}`}
                     >
                       Live site
                     </a>
@@ -78,7 +79,7 @@ export default function Projects({ projects, categories }) {
                       href={project.repo}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="font-medium text-nav hover:underline"
+                      className={`font-medium hover:underline ${linkColor}`}
                     >
                       GitHub repo
                     </a>

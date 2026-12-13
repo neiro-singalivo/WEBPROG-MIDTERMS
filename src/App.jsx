@@ -45,10 +45,7 @@ function App() {
       </div>
 
       <Skills skills={skills} />
-      <Projects
-        projects={projects}
-        categories={categories}
-      />
+      <Projects projects={projects} categories={categories} theme={theme} />
     </div>
   );
 }
